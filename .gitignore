@@ -1,1 +1,22 @@
 plan.md
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# env
+.env
+.env.local
+
+# data
+data/raw/**
+!data/raw/.gitkeep
+data/derived/**
+!data/derived/.gitkeep
+data/pages/**
+!data/pages/.gitkeep
